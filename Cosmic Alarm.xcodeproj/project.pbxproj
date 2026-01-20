@@ -14,6 +14,84 @@
 		7A10B9FE2F1C85170074E007 /* Cosmic_AlarmTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A10B9FD2F1C85170074E007 /* Cosmic_AlarmTests.swift */; };
 		7A10BA082F1C85170074E007 /* Cosmic_AlarmUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A10BA072F1C85170074E007 /* Cosmic_AlarmUITests.swift */; };
 		7A10BA0A2F1C85170074E007 /* Cosmic_AlarmUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A10BA092F1C85170074E007 /* Cosmic_AlarmUITestsLaunchTests.swift */; };
+		7A639A572F1F028200A76696 /* SettingsRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0432F1CE142001D81C2 /* SettingsRow.swift */; };
+		7A639A582F1F028200A76696 /* AuthenticationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0362F1CE142001D81C2 /* AuthenticationService.swift */; };
+		7A639A592F1F028200A76696 /* CosmosEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D02E2F1CE142001D81C2 /* CosmosEntry.swift */; };
+		7A639A5A2F1F028200A76696 /* CosmicButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0422F1CE142001D81C2 /* CosmicButton.swift */; };
+		7A639A5B2F1F028200A76696 /* AsyncImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0412F1CE142001D81C2 /* AsyncImageView.swift */; };
+		7A639A5C2F1F028200A76696 /* FirestoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0372F1CE142001D81C2 /* FirestoreService.swift */; };
+		7A639A5D2F1F028200A76696 /* PartnerSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0462F1CE142001D81C2 /* PartnerSettingsView.swift */; };
+		7A639A5E2F1F028200A76696 /* AlarmService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0342F1CE142001D81C2 /* AlarmService.swift */; };
+		7A639A5F2F1F028200A76696 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D03F2F1CE142001D81C2 /* LoginView.swift */; };
+		7A639A602F1F028200A76696 /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0382F1CE142001D81C2 /* StorageService.swift */; };
+		7A639A612F1F028200A76696 /* ArchiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D03C2F1CE142001D81C2 /* ArchiveView.swift */; };
+		7A639A622F1F028200A76696 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D03A2F1CE142001D81C2 /* Theme.swift */; };
+		7A639A632F1F028200A76696 /* WaitingStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D04C2F1CE142001D81C2 /* WaitingStateView.swift */; };
+		7A639A642F1F028200A76696 /* Notification.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0302F1CE142001D81C2 /* Notification.swift */; };
+		7A639A652F1F028200A76696 /* NotificationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D04E2F1CE142001D81C2 /* NotificationsView.swift */; };
+		7A639A662F1F028200A76696 /* ConnectPartnerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0452F1CE142001D81C2 /* ConnectPartnerView.swift */; };
+		7A639A672F1F028200A76696 /* RitualResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0312F1CE142001D81C2 /* RitualResponse.swift */; };
+		7A639A682F1F028200A76696 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0352F1CE142001D81C2 /* AppState.swift */; };
+		7A639A692F1F028200A76696 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0492F1CE142001D81C2 /* MainTabView.swift */; };
+		7A639A6A2F1F028200A76696 /* ArchiveFavorite.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D02C2F1CE142001D81C2 /* ArchiveFavorite.swift */; };
+		7A639A6B2F1F028200A76696 /* LocalAudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AE53D202F1D3CD50002F603 /* LocalAudioManager.swift */; };
+		7A639A6C2F1F028200A76696 /* RisingStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D04A2F1CE142001D81C2 /* RisingStateView.swift */; };
+		7A639A6D2F1F028200A76696 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D04F2F1CE142001D81C2 /* SettingsView.swift */; };
+		7A639A6E2F1F028200A76696 /* UploadCosmosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D04B2F1CE142001D81C2 /* UploadCosmosView.swift */; };
+		7A639A6F2F1F028200A76696 /* AudioLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D03D2F1CE142001D81C2 /* AudioLibraryView.swift */; };
+		7A639A702F1F028200A76696 /* AudioAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D02D2F1CE142001D81C2 /* AudioAsset.swift */; };
+		7A639A712F1F028200A76696 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0322F1CE142001D81C2 /* User.swift */; };
+		7A639A722F1F028200A76696 /* LocalImageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A8A4F572F1DF4DF00F92110 /* LocalImageManager.swift */; };
+		7A639A732F1F028200A76696 /* Coupling.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D02F2F1CE142001D81C2 /* Coupling.swift */; };
+		7A639A742F1F028200A76696 /* AlarmingStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0482F1CE142001D81C2 /* AlarmingStateView.swift */; };
+		7A639A752F1F028200A76696 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A10B9EE2F1C85150074E007 /* ContentView.swift */; };
+		7A639A762F1F028200A76696 /* Cosmic_AlarmApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A10B9EC2F1C85150074E007 /* Cosmic_AlarmApp.swift */; };
+		7A639A782F1F028200A76696 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		7A639A792F1F028200A76696 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		7A639A7A2F1F028200A76696 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		7A639A7B2F1F028200A76696 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		7A639A7C2F1F028200A76696 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		7A639A7D2F1F028200A76696 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		7A639A7F2F1F028200A76696 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7A10B9F32F1C85170074E007 /* Preview Assets.xcassets */; };
+		7A639A802F1F028200A76696 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7A10B9F02F1C85170074E007 /* Assets.xcassets */; };
+		7A639A812F1F028200A76696 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 7AE53D1C2F1CE61F0002F603 /* GoogleService-Info.plist */; };
+		7A8A4F582F1DF4DF00F92110 /* LocalImageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A8A4F572F1DF4DF00F92110 /* LocalImageManager.swift */; };
+		7A96D0252F1CD1AA001D81C2 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 7A96D0242F1CD1AA001D81C2 /* FirebaseCore */; };
+		7A96D0272F1CD266001D81C2 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 7A96D0262F1CD266001D81C2 /* FirebaseAuth */; };
+		7A96D0292F1CD272001D81C2 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 7A96D0282F1CD272001D81C2 /* GoogleSignIn */; };
+		7A96D02B2F1CD27A001D81C2 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 7A96D02A2F1CD27A001D81C2 /* GoogleSignInSwift */; };
+		7A96D0522F1CE142001D81C2 /* SettingsRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0432F1CE142001D81C2 /* SettingsRow.swift */; };
+		7A96D0532F1CE142001D81C2 /* AuthenticationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0362F1CE142001D81C2 /* AuthenticationService.swift */; };
+		7A96D0542F1CE142001D81C2 /* CosmosEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D02E2F1CE142001D81C2 /* CosmosEntry.swift */; };
+		7A96D0552F1CE142001D81C2 /* CosmicButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0422F1CE142001D81C2 /* CosmicButton.swift */; };
+		7A96D0562F1CE142001D81C2 /* AsyncImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0412F1CE142001D81C2 /* AsyncImageView.swift */; };
+		7A96D0572F1CE142001D81C2 /* FirestoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0372F1CE142001D81C2 /* FirestoreService.swift */; };
+		7A96D0582F1CE142001D81C2 /* PartnerSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0462F1CE142001D81C2 /* PartnerSettingsView.swift */; };
+		7A96D0592F1CE142001D81C2 /* AlarmService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0342F1CE142001D81C2 /* AlarmService.swift */; };
+		7A96D05A2F1CE142001D81C2 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D03F2F1CE142001D81C2 /* LoginView.swift */; };
+		7A96D05B2F1CE142001D81C2 /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0382F1CE142001D81C2 /* StorageService.swift */; };
+		7A96D05C2F1CE142001D81C2 /* ArchiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D03C2F1CE142001D81C2 /* ArchiveView.swift */; };
+		7A96D05D2F1CE142001D81C2 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D03A2F1CE142001D81C2 /* Theme.swift */; };
+		7A96D05E2F1CE142001D81C2 /* WaitingStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D04C2F1CE142001D81C2 /* WaitingStateView.swift */; };
+		7A96D05F2F1CE142001D81C2 /* Notification.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0302F1CE142001D81C2 /* Notification.swift */; };
+		7A96D0602F1CE142001D81C2 /* NotificationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D04E2F1CE142001D81C2 /* NotificationsView.swift */; };
+		7A96D0612F1CE142001D81C2 /* ConnectPartnerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0452F1CE142001D81C2 /* ConnectPartnerView.swift */; };
+		7A96D0622F1CE142001D81C2 /* RitualResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0312F1CE142001D81C2 /* RitualResponse.swift */; };
+		7A96D0632F1CE142001D81C2 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0352F1CE142001D81C2 /* AppState.swift */; };
+		7A96D0642F1CE142001D81C2 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0492F1CE142001D81C2 /* MainTabView.swift */; };
+		7A96D0652F1CE142001D81C2 /* ArchiveFavorite.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D02C2F1CE142001D81C2 /* ArchiveFavorite.swift */; };
+		7A96D0662F1CE142001D81C2 /* RisingStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D04A2F1CE142001D81C2 /* RisingStateView.swift */; };
+		7A96D0672F1CE142001D81C2 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D04F2F1CE142001D81C2 /* SettingsView.swift */; };
+		7A96D0682F1CE142001D81C2 /* UploadCosmosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D04B2F1CE142001D81C2 /* UploadCosmosView.swift */; };
+		7A96D0692F1CE142001D81C2 /* AudioLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D03D2F1CE142001D81C2 /* AudioLibraryView.swift */; };
+		7A96D06A2F1CE142001D81C2 /* AudioAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D02D2F1CE142001D81C2 /* AudioAsset.swift */; };
+		7A96D06B2F1CE142001D81C2 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0322F1CE142001D81C2 /* User.swift */; };
+		7A96D06C2F1CE142001D81C2 /* Coupling.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D02F2F1CE142001D81C2 /* Coupling.swift */; };
+		7A96D06D2F1CE142001D81C2 /* AlarmingStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A96D0482F1CE142001D81C2 /* AlarmingStateView.swift */; };
+		7A96D06F2F1CE191001D81C2 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 7A96D06E2F1CE191001D81C2 /* FirebaseStorage */; };
+		7A96D0712F1CE1EF001D81C2 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 7A96D0702F1CE1EF001D81C2 /* FirebaseFirestore */; };
+		7AE53D1D2F1CE61F0002F603 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 7AE53D1C2F1CE61F0002F603 /* GoogleService-Info.plist */; };
+		7AE53D212F1D3CD50002F603 /* LocalAudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AE53D202F1D3CD50002F603 /* LocalAudioManager.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,6 +122,40 @@
 		7A10BA032F1C85170074E007 /* Cosmic AlarmUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Cosmic AlarmUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		7A10BA072F1C85170074E007 /* Cosmic_AlarmUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cosmic_AlarmUITests.swift; sourceTree = "<group>"; };
 		7A10BA092F1C85170074E007 /* Cosmic_AlarmUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cosmic_AlarmUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		7A639A852F1F028200A76696 /* Cosmic Alarm UserB.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Cosmic Alarm UserB.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A639A862F1F028200A76696 /* Cosmic Alarm copy-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Cosmic Alarm copy-Info.plist"; path = "/Users/chizhenghao/Documents/Cosmic Alarm/Cosmic Alarm copy-Info.plist"; sourceTree = "<absolute>"; };
+		7A639AB82F1F037100A76696 /* Cosmic Alarm copy copy-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Cosmic Alarm copy copy-Info.plist"; path = "/Users/chizhenghao/Documents/Cosmic Alarm/Cosmic Alarm copy copy-Info.plist"; sourceTree = "<absolute>"; };
+		7A8A4F572F1DF4DF00F92110 /* LocalImageManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalImageManager.swift; sourceTree = "<group>"; };
+		7A96D02C2F1CE142001D81C2 /* ArchiveFavorite.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchiveFavorite.swift; sourceTree = "<group>"; };
+		7A96D02D2F1CE142001D81C2 /* AudioAsset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioAsset.swift; sourceTree = "<group>"; };
+		7A96D02E2F1CE142001D81C2 /* CosmosEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmosEntry.swift; sourceTree = "<group>"; };
+		7A96D02F2F1CE142001D81C2 /* Coupling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coupling.swift; sourceTree = "<group>"; };
+		7A96D0302F1CE142001D81C2 /* Notification.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notification.swift; sourceTree = "<group>"; };
+		7A96D0312F1CE142001D81C2 /* RitualResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RitualResponse.swift; sourceTree = "<group>"; };
+		7A96D0322F1CE142001D81C2 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		7A96D0342F1CE142001D81C2 /* AlarmService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmService.swift; sourceTree = "<group>"; };
+		7A96D0352F1CE142001D81C2 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		7A96D0362F1CE142001D81C2 /* AuthenticationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationService.swift; sourceTree = "<group>"; };
+		7A96D0372F1CE142001D81C2 /* FirestoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirestoreService.swift; sourceTree = "<group>"; };
+		7A96D0382F1CE142001D81C2 /* StorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageService.swift; sourceTree = "<group>"; };
+		7A96D03A2F1CE142001D81C2 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		7A96D03C2F1CE142001D81C2 /* ArchiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchiveView.swift; sourceTree = "<group>"; };
+		7A96D03D2F1CE142001D81C2 /* AudioLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioLibraryView.swift; sourceTree = "<group>"; };
+		7A96D03F2F1CE142001D81C2 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		7A96D0412F1CE142001D81C2 /* AsyncImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AsyncImageView.swift; sourceTree = "<group>"; };
+		7A96D0422F1CE142001D81C2 /* CosmicButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmicButton.swift; sourceTree = "<group>"; };
+		7A96D0432F1CE142001D81C2 /* SettingsRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsRow.swift; sourceTree = "<group>"; };
+		7A96D0452F1CE142001D81C2 /* ConnectPartnerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectPartnerView.swift; sourceTree = "<group>"; };
+		7A96D0462F1CE142001D81C2 /* PartnerSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartnerSettingsView.swift; sourceTree = "<group>"; };
+		7A96D0482F1CE142001D81C2 /* AlarmingStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmingStateView.swift; sourceTree = "<group>"; };
+		7A96D0492F1CE142001D81C2 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		7A96D04A2F1CE142001D81C2 /* RisingStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RisingStateView.swift; sourceTree = "<group>"; };
+		7A96D04B2F1CE142001D81C2 /* UploadCosmosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UploadCosmosView.swift; sourceTree = "<group>"; };
+		7A96D04C2F1CE142001D81C2 /* WaitingStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaitingStateView.swift; sourceTree = "<group>"; };
+		7A96D04E2F1CE142001D81C2 /* NotificationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsView.swift; sourceTree = "<group>"; };
+		7A96D04F2F1CE142001D81C2 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		7AE53D1C2F1CE61F0002F603 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		7AE53D202F1D3CD50002F603 /* LocalAudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalAudioManager.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,6 +163,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7A96D0252F1CD1AA001D81C2 /* FirebaseCore in Frameworks */,
+				7A96D0272F1CD266001D81C2 /* FirebaseAuth in Frameworks */,
+				7A96D0292F1CD272001D81C2 /* GoogleSignIn in Frameworks */,
+				7A96D06F2F1CE191001D81C2 /* FirebaseStorage in Frameworks */,
+				7A96D02B2F1CD27A001D81C2 /* GoogleSignInSwift in Frameworks */,
+				7A96D0712F1CE1EF001D81C2 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -68,6 +186,19 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7A639A772F1F028200A76696 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A639A782F1F028200A76696 /* (null) in Frameworks */,
+				7A639A792F1F028200A76696 /* (null) in Frameworks */,
+				7A639A7A2F1F028200A76696 /* (null) in Frameworks */,
+				7A639A7B2F1F028200A76696 /* (null) in Frameworks */,
+				7A639A7C2F1F028200A76696 /* (null) in Frameworks */,
+				7A639A7D2F1F028200A76696 /* (null) in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -77,6 +208,9 @@
 				7A10B9EB2F1C85150074E007 /* Cosmic Alarm */,
 				7A10B9FC2F1C85170074E007 /* Cosmic AlarmTests */,
 				7A10BA062F1C85170074E007 /* Cosmic AlarmUITests */,
+				7A96D0232F1CD1AA001D81C2 /* Frameworks */,
+				7A639A862F1F028200A76696 /* Cosmic Alarm copy-Info.plist */,
+				7A639AB82F1F037100A76696 /* Cosmic Alarm copy copy-Info.plist */,
 				7A10B9EA2F1C85150074E007 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -87,6 +221,7 @@
 				7A10B9E92F1C85150074E007 /* Cosmic Alarm.app */,
 				7A10B9F92F1C85170074E007 /* Cosmic AlarmTests.xctest */,
 				7A10BA032F1C85170074E007 /* Cosmic AlarmUITests.xctest */,
+				7A639A852F1F028200A76696 /* Cosmic Alarm UserB.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -94,6 +229,11 @@
 		7A10B9EB2F1C85150074E007 /* Cosmic Alarm */ = {
 			isa = PBXGroup;
 			children = (
+				7AE53D1C2F1CE61F0002F603 /* GoogleService-Info.plist */,
+				7A96D0332F1CE142001D81C2 /* Models */,
+				7A96D0392F1CE142001D81C2 /* Services */,
+				7A96D03B2F1CE142001D81C2 /* Utilities */,
+				7A96D0512F1CE142001D81C2 /* Views */,
 				7A10B9EC2F1C85150074E007 /* Cosmic_AlarmApp.swift */,
 				7A10B9EE2F1C85150074E007 /* ContentView.swift */,
 				7A10B9F02F1C85170074E007 /* Assets.xcassets */,
@@ -125,6 +265,119 @@
 				7A10BA092F1C85170074E007 /* Cosmic_AlarmUITestsLaunchTests.swift */,
 			);
 			path = "Cosmic AlarmUITests";
+			sourceTree = "<group>";
+		};
+		7A96D0232F1CD1AA001D81C2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		7A96D0332F1CE142001D81C2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				7A96D02C2F1CE142001D81C2 /* ArchiveFavorite.swift */,
+				7A96D02D2F1CE142001D81C2 /* AudioAsset.swift */,
+				7A96D02E2F1CE142001D81C2 /* CosmosEntry.swift */,
+				7A96D02F2F1CE142001D81C2 /* Coupling.swift */,
+				7A96D0302F1CE142001D81C2 /* Notification.swift */,
+				7A96D0312F1CE142001D81C2 /* RitualResponse.swift */,
+				7A96D0322F1CE142001D81C2 /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7A96D0392F1CE142001D81C2 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				7A8A4F572F1DF4DF00F92110 /* LocalImageManager.swift */,
+				7AE53D202F1D3CD50002F603 /* LocalAudioManager.swift */,
+				7A96D0342F1CE142001D81C2 /* AlarmService.swift */,
+				7A96D0352F1CE142001D81C2 /* AppState.swift */,
+				7A96D0362F1CE142001D81C2 /* AuthenticationService.swift */,
+				7A96D0372F1CE142001D81C2 /* FirestoreService.swift */,
+				7A96D0382F1CE142001D81C2 /* StorageService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		7A96D03B2F1CE142001D81C2 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				7A96D03A2F1CE142001D81C2 /* Theme.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		7A96D03E2F1CE142001D81C2 /* Archive */ = {
+			isa = PBXGroup;
+			children = (
+				7A96D03C2F1CE142001D81C2 /* ArchiveView.swift */,
+				7A96D03D2F1CE142001D81C2 /* AudioLibraryView.swift */,
+			);
+			path = Archive;
+			sourceTree = "<group>";
+		};
+		7A96D0402F1CE142001D81C2 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				7A96D03F2F1CE142001D81C2 /* LoginView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		7A96D0442F1CE142001D81C2 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				7A96D0412F1CE142001D81C2 /* AsyncImageView.swift */,
+				7A96D0422F1CE142001D81C2 /* CosmicButton.swift */,
+				7A96D0432F1CE142001D81C2 /* SettingsRow.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		7A96D0472F1CE142001D81C2 /* Couple */ = {
+			isa = PBXGroup;
+			children = (
+				7A96D0452F1CE142001D81C2 /* ConnectPartnerView.swift */,
+				7A96D0462F1CE142001D81C2 /* PartnerSettingsView.swift */,
+			);
+			path = Couple;
+			sourceTree = "<group>";
+		};
+		7A96D04D2F1CE142001D81C2 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				7A96D0482F1CE142001D81C2 /* AlarmingStateView.swift */,
+				7A96D0492F1CE142001D81C2 /* MainTabView.swift */,
+				7A96D04A2F1CE142001D81C2 /* RisingStateView.swift */,
+				7A96D04B2F1CE142001D81C2 /* UploadCosmosView.swift */,
+				7A96D04C2F1CE142001D81C2 /* WaitingStateView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		7A96D0502F1CE142001D81C2 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				7A96D04E2F1CE142001D81C2 /* NotificationsView.swift */,
+				7A96D04F2F1CE142001D81C2 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		7A96D0512F1CE142001D81C2 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7A96D03E2F1CE142001D81C2 /* Archive */,
+				7A96D0402F1CE142001D81C2 /* Auth */,
+				7A96D0442F1CE142001D81C2 /* Components */,
+				7A96D0472F1CE142001D81C2 /* Couple */,
+				7A96D04D2F1CE142001D81C2 /* Main */,
+				7A96D0502F1CE142001D81C2 /* Settings */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -183,6 +436,23 @@
 			productReference = 7A10BA032F1C85170074E007 /* Cosmic AlarmUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		7A639A552F1F028200A76696 /* Cosmic Alarm UserB */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7A639A822F1F028200A76696 /* Build configuration list for PBXNativeTarget "Cosmic Alarm UserB" */;
+			buildPhases = (
+				7A639A562F1F028200A76696 /* Sources */,
+				7A639A772F1F028200A76696 /* Frameworks */,
+				7A639A7E2F1F028200A76696 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Cosmic Alarm UserB";
+			productName = "Cosmic Alarm";
+			productReference = 7A639A852F1F028200A76696 /* Cosmic Alarm UserB.app */;
+			productType = "com.apple.product-type.application";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -215,6 +485,10 @@
 				Base,
 			);
 			mainGroup = 7A10B9E02F1C85150074E007;
+			packageReferences = (
+				7AA7E0422F1CB13300FDD0C6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				7AA7E0432F1CB16B00FDD0C6 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
 			productRefGroup = 7A10B9EA2F1C85150074E007 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -222,6 +496,7 @@
 				7A10B9E82F1C85150074E007 /* Cosmic Alarm */,
 				7A10B9F82F1C85170074E007 /* Cosmic AlarmTests */,
 				7A10BA022F1C85170074E007 /* Cosmic AlarmUITests */,
+				7A639A552F1F028200A76696 /* Cosmic Alarm UserB */,
 			);
 		};
 /* End PBXProject section */
@@ -233,6 +508,7 @@
 			files = (
 				7A10B9F42F1C85170074E007 /* Preview Assets.xcassets in Resources */,
 				7A10B9F12F1C85170074E007 /* Assets.xcassets in Resources */,
+				7AE53D1D2F1CE61F0002F603 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -250,6 +526,16 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7A639A7E2F1F028200A76696 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A639A7F2F1F028200A76696 /* Preview Assets.xcassets in Resources */,
+				7A639A802F1F028200A76696 /* Assets.xcassets in Resources */,
+				7A639A812F1F028200A76696 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -257,6 +543,36 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7A96D0522F1CE142001D81C2 /* SettingsRow.swift in Sources */,
+				7A96D0532F1CE142001D81C2 /* AuthenticationService.swift in Sources */,
+				7A96D0542F1CE142001D81C2 /* CosmosEntry.swift in Sources */,
+				7A96D0552F1CE142001D81C2 /* CosmicButton.swift in Sources */,
+				7A96D0562F1CE142001D81C2 /* AsyncImageView.swift in Sources */,
+				7A96D0572F1CE142001D81C2 /* FirestoreService.swift in Sources */,
+				7A96D0582F1CE142001D81C2 /* PartnerSettingsView.swift in Sources */,
+				7A96D0592F1CE142001D81C2 /* AlarmService.swift in Sources */,
+				7A96D05A2F1CE142001D81C2 /* LoginView.swift in Sources */,
+				7A96D05B2F1CE142001D81C2 /* StorageService.swift in Sources */,
+				7A96D05C2F1CE142001D81C2 /* ArchiveView.swift in Sources */,
+				7A96D05D2F1CE142001D81C2 /* Theme.swift in Sources */,
+				7A96D05E2F1CE142001D81C2 /* WaitingStateView.swift in Sources */,
+				7A96D05F2F1CE142001D81C2 /* Notification.swift in Sources */,
+				7A96D0602F1CE142001D81C2 /* NotificationsView.swift in Sources */,
+				7A96D0612F1CE142001D81C2 /* ConnectPartnerView.swift in Sources */,
+				7A96D0622F1CE142001D81C2 /* RitualResponse.swift in Sources */,
+				7A96D0632F1CE142001D81C2 /* AppState.swift in Sources */,
+				7A96D0642F1CE142001D81C2 /* MainTabView.swift in Sources */,
+				7A96D0652F1CE142001D81C2 /* ArchiveFavorite.swift in Sources */,
+				7AE53D212F1D3CD50002F603 /* LocalAudioManager.swift in Sources */,
+				7A96D0662F1CE142001D81C2 /* RisingStateView.swift in Sources */,
+				7A96D0672F1CE142001D81C2 /* SettingsView.swift in Sources */,
+				7A96D0682F1CE142001D81C2 /* UploadCosmosView.swift in Sources */,
+				7A96D0692F1CE142001D81C2 /* AudioLibraryView.swift in Sources */,
+				7A96D06A2F1CE142001D81C2 /* AudioAsset.swift in Sources */,
+				7A96D06B2F1CE142001D81C2 /* User.swift in Sources */,
+				7A8A4F582F1DF4DF00F92110 /* LocalImageManager.swift in Sources */,
+				7A96D06C2F1CE142001D81C2 /* Coupling.swift in Sources */,
+				7A96D06D2F1CE142001D81C2 /* AlarmingStateView.swift in Sources */,
 				7A10B9EF2F1C85150074E007 /* ContentView.swift in Sources */,
 				7A10B9ED2F1C85150074E007 /* Cosmic_AlarmApp.swift in Sources */,
 			);
@@ -276,6 +592,45 @@
 			files = (
 				7A10BA0A2F1C85170074E007 /* Cosmic_AlarmUITestsLaunchTests.swift in Sources */,
 				7A10BA082F1C85170074E007 /* Cosmic_AlarmUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7A639A562F1F028200A76696 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A639A572F1F028200A76696 /* SettingsRow.swift in Sources */,
+				7A639A582F1F028200A76696 /* AuthenticationService.swift in Sources */,
+				7A639A592F1F028200A76696 /* CosmosEntry.swift in Sources */,
+				7A639A5A2F1F028200A76696 /* CosmicButton.swift in Sources */,
+				7A639A5B2F1F028200A76696 /* AsyncImageView.swift in Sources */,
+				7A639A5C2F1F028200A76696 /* FirestoreService.swift in Sources */,
+				7A639A5D2F1F028200A76696 /* PartnerSettingsView.swift in Sources */,
+				7A639A5E2F1F028200A76696 /* AlarmService.swift in Sources */,
+				7A639A5F2F1F028200A76696 /* LoginView.swift in Sources */,
+				7A639A602F1F028200A76696 /* StorageService.swift in Sources */,
+				7A639A612F1F028200A76696 /* ArchiveView.swift in Sources */,
+				7A639A622F1F028200A76696 /* Theme.swift in Sources */,
+				7A639A632F1F028200A76696 /* WaitingStateView.swift in Sources */,
+				7A639A642F1F028200A76696 /* Notification.swift in Sources */,
+				7A639A652F1F028200A76696 /* NotificationsView.swift in Sources */,
+				7A639A662F1F028200A76696 /* ConnectPartnerView.swift in Sources */,
+				7A639A672F1F028200A76696 /* RitualResponse.swift in Sources */,
+				7A639A682F1F028200A76696 /* AppState.swift in Sources */,
+				7A639A692F1F028200A76696 /* MainTabView.swift in Sources */,
+				7A639A6A2F1F028200A76696 /* ArchiveFavorite.swift in Sources */,
+				7A639A6B2F1F028200A76696 /* LocalAudioManager.swift in Sources */,
+				7A639A6C2F1F028200A76696 /* RisingStateView.swift in Sources */,
+				7A639A6D2F1F028200A76696 /* SettingsView.swift in Sources */,
+				7A639A6E2F1F028200A76696 /* UploadCosmosView.swift in Sources */,
+				7A639A6F2F1F028200A76696 /* AudioLibraryView.swift in Sources */,
+				7A639A702F1F028200A76696 /* AudioAsset.swift in Sources */,
+				7A639A712F1F028200A76696 /* User.swift in Sources */,
+				7A639A722F1F028200A76696 /* LocalImageManager.swift in Sources */,
+				7A639A732F1F028200A76696 /* Coupling.swift in Sources */,
+				7A639A742F1F028200A76696 /* AlarmingStateView.swift in Sources */,
+				7A639A752F1F028200A76696 /* ContentView.swift in Sources */,
+				7A639A762F1F028200A76696 /* Cosmic_AlarmApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -351,6 +706,7 @@
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
+				NEW_SETTING = "";
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
@@ -408,6 +764,7 @@
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
+				NEW_SETTING = "";
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
@@ -422,19 +779,16 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Cosmic Alarm/Preview Content\"";
+				DEVELOPMENT_TEAM = 235JW6GCXN;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Cosmic Alarm/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "Felix.Cosmic-Alarm";
+				PRODUCT_BUNDLE_IDENTIFIER = zhenghaochi.cosmicalarm;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -450,19 +804,16 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Cosmic Alarm/Preview Content\"";
+				DEVELOPMENT_TEAM = 235JW6GCXN;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Cosmic Alarm/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "Felix.Cosmic-Alarm";
+				PRODUCT_BUNDLE_IDENTIFIER = zhenghaochi.cosmicalarm;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -542,6 +893,56 @@
 			};
 			name = Release;
 		};
+		7A639A832F1F028200A76696 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Cosmic Alarm/Preview Content\"";
+				DEVELOPMENT_TEAM = 2XNQBXC5QY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Cosmic Alarm copy-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Felix.Cosmic-Alarm-UserB";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7A639A842F1F028200A76696 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Cosmic Alarm/Preview Content\"";
+				DEVELOPMENT_TEAM = 2XNQBXC5QY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Cosmic Alarm copy-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Felix.Cosmic-Alarm-UserB";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -581,7 +982,68 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		7A639A822F1F028200A76696 /* Build configuration list for PBXNativeTarget "Cosmic Alarm UserB" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A639A832F1F028200A76696 /* Debug */,
+				7A639A842F1F028200A76696 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7AA7E0422F1CB13300FDD0C6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.8.0;
+			};
+		};
+		7AA7E0432F1CB16B00FDD0C6 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7A96D0242F1CD1AA001D81C2 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7AA7E0422F1CB13300FDD0C6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		7A96D0262F1CD266001D81C2 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7AA7E0422F1CB13300FDD0C6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		7A96D0282F1CD272001D81C2 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7AA7E0432F1CB16B00FDD0C6 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		7A96D02A2F1CD27A001D81C2 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7AA7E0432F1CB16B00FDD0C6 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		7A96D06E2F1CE191001D81C2 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7AA7E0422F1CB13300FDD0C6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		7A96D0702F1CE1EF001D81C2 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7AA7E0422F1CB13300FDD0C6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 7A10B9E12F1C85150074E007 /* Project object */;
 }
